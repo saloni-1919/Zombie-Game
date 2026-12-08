@@ -1,22 +1,42 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>game-over</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zombie Game | Game Over</title>
     <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
+<body class="home-page">
 
-<body>
-    <div class="gameover-bg">
-        <img src="./assets/zombie-hand.png" alt="">
-        <img src="./assets/Oops text.png" alt="">
-        <h2>You got eatten by the zoombie</h2>
-        <div class="flex-centered" id="button">Try Again</div>
-    </div>
-    <script src="./app.js"></script>
+    <main class="result">
+
+        <img class="art"
+             src="assets/zombie-hand.png"
+             alt="">
+
+        <img class="result-text"
+             src="assets/Oops text.png"
+             alt="Game Over">
+
+        <h1>Game Over</h1>
+
+        <p>The outbreak overwhelmed you.</p>
+
+        <div class="stats" id="result-stats"></div>
+
+        <a class="primary" id="retry" href="game.html">
+            Play Again
+        </a>
+
+        <a href="index.html">
+            Main Menu
+        </a>
+
+    </main>
+
+    <footer>Developed by Saloni Nathani</footer>
+
 </body>
-
 </html>

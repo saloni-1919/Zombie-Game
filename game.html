@@ -1,23 +1,79 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zombie Shoot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zombie Game | Battle Arena</title>
     <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
 </head>
+<body class="game-page">
 
-<body>
-    <div class="game" id="game-body">
-        <div id="timer-box"><span>Time: </span><span id="timer">60</span><span> sec</span></div>
-        <div id="max-lives">
-            <div id="lives">
-            </div>
+    <header class="hud">
+        <div>
+            Score
+            <strong id="score">0</strong>
         </div>
-    </div>
-    </div>
-    <script src="./game.js"></script>
-</body>
 
+        <div>
+            Time
+            <strong id="timer">60</strong>
+        </div>
+
+        <div>
+            Lives
+            <strong id="lives">3</strong>
+        </div>
+
+        <div>
+            Accuracy
+            <strong id="accuracy">0%</strong>
+        </div>
+
+        <div>
+            Combo
+            <strong id="combo">0</strong>
+        </div>
+    </header>
+
+    <nav class="toolbar">
+        <span id="difficulty-label"></span>
+
+        <button id="music">Music: On</button>
+        <button id="sound">SFX: On</button>
+        <button id="pause">Pause</button>
+
+        <a href="index.html">Home</a>
+    </nav>
+
+    <main class="game" id="arena" aria-label="Zombie survival arena">
+        <div id="message" role="status"></div>
+    </main>
+
+    <div class="health">
+        <div id="health-bar"></div>
+    </div>
+
+    <section class="overlay" id="overlay">
+        <div class="panel">
+            <h1 id="overlay-title">Ready?</h1>
+
+            <p id="overlay-message">
+                Click or tap zombies before they escape.
+            </p>
+
+            <button class="primary" id="resume">
+                Start Survival
+            </button>
+
+            <button id="restart">Restart</button>
+
+            <a href="index.html">Main Menu</a>
+        </div>
+    </section>
+
+    <footer>Developed by Saloni Nathani</footer>
+
+</body>
 </html>

@@ -1,19 +1,54 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Zombie Shoot</title>
-    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zombie Game | Survival Arena</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
+<body class="home-page">
 
-<body>
-    <div class="home">
-        <img src="./assets/logo.png" alt="logo" id="logo" />
-        <div class="flex-centered" id="button">START</div>
-    </div>
-    <script src="./app.js"></script>
+    <main class="home">
+        <img class="logo" src="assets/logo.png" alt="Zombie Game">
+
+        <p class="eyebrow">ARCADE SURVIVAL</p>
+        <h1>Survive the Outbreak</h1>
+        <p>Stop the zombies before they escape.</p>
+
+        <form class="panel" id="setup">
+            <label for="mode">Game Mode</label>
+
+            <select id="mode">
+                <option value="timed">Timed Survival — 60 Seconds</option>
+                <option value="endless">Endless Survival</option>
+            </select>
+
+            <label for="difficulty">Difficulty</label>
+
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+
+            <button class="primary" type="submit">
+                Start Game
+            </button>
+
+            <small>
+                Click or tap zombies. Escape pauses the game.
+            </small>
+        </form>
+
+        <section class="panel">
+            <h2>High Scores</h2>
+            <div id="leaderboard"></div>
+        </section>
+    </main>
+
+    <footer>Developed by Saloni Nathani</footer>
+
 </body>
-
 </html>
